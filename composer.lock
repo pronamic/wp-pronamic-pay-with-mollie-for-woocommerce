@@ -1271,16 +1271,16 @@
         },
         {
             "name": "wp-pay-extensions/woocommerce",
-            "version": "v4.17.0",
+            "version": "v4.17.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/pronamic/wp-pronamic-pay-woocommerce.git",
-                "reference": "1b9043458f228f2226178c4114a10e5c628d956d"
+                "reference": "8da10422eee2ae938126a3241054c3873966342b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/pronamic/wp-pronamic-pay-woocommerce/zipball/1b9043458f228f2226178c4114a10e5c628d956d",
-                "reference": "1b9043458f228f2226178c4114a10e5c628d956d",
+                "url": "https://api.github.com/repos/pronamic/wp-pronamic-pay-woocommerce/zipball/8da10422eee2ae938126a3241054c3873966342b",
+                "reference": "8da10422eee2ae938126a3241054c3873966342b",
                 "shasum": ""
             },
             "require": {
@@ -1362,21 +1362,21 @@
                 "issues": "https://github.com/wp-pay-extensions/woocommerce/issues",
                 "source": "https://github.com/wp-pay-extensions/woocommerce"
             },
-            "time": "2026-11-17T09:55:44+00:00",
-            "published-time": "2026-11-17T09:55:49+00:00"
+            "time": "2026-12-23T13:32:35+00:00",
+            "published-time": "2026-12-23T13:32:40+00:00"
         },
         {
             "name": "wp-pay-gateways/mollie",
-            "version": "v4.22.0",
+            "version": "v4.22.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/pronamic/wp-pronamic-pay-mollie.git",
-                "reference": "f2c5e0f53cacbf30781bc0431e7bed5e378c6563"
+                "reference": "b18181b4647561a02b97c4e63b55a38d491e6508"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/pronamic/wp-pronamic-pay-mollie/zipball/f2c5e0f53cacbf30781bc0431e7bed5e378c6563",
-                "reference": "f2c5e0f53cacbf30781bc0431e7bed5e378c6563",
+                "url": "https://api.github.com/repos/pronamic/wp-pronamic-pay-mollie/zipball/b18181b4647561a02b97c4e63b55a38d491e6508",
+                "reference": "b18181b4647561a02b97c4e63b55a38d491e6508",
                 "shasum": ""
             },
             "require": {
@@ -1398,19 +1398,27 @@
                 "phpmetrics/phpmetrics": "^2.9",
                 "phpstan/extension-installer": "^1.4",
                 "phpstan/phpstan": "^2.1",
+                "phpunit/phpunit": "^9.6",
                 "pronamic/wp-coding-standards": "^2.4",
                 "rector/rector": "^2.2",
                 "roots/wordpress": "^6.8",
                 "solvebeam/wp-hooks-documentor": "^1.4",
                 "szepeviktor/phpstan-wordpress": "^2.0",
-                "vimeo/psalm": "^5.26",
-                "wordpress/sqlite-database-integration": "^2.2",
+                "vimeo/psalm": "^6.0",
                 "wp-cli/dist-archive-command": "*",
                 "wp-cli/wp-cli": "^2.12",
                 "wp-phpunit/wp-phpunit": "^6.8",
+                "wp-plugin/sqlite-database-integration": "^3.1",
                 "yoast/phpunit-polyfills": "^4.0"
             },
             "type": "wordpress-plugin",
+            "extra": {
+                "installer-paths": {
+                    "vendor/{$vendor}/{$name}/": [
+                        "type:wordpress-plugin"
+                    ]
+                }
+            },
             "autoload": {
                 "psr-4": {
                     "Pronamic\\WordPress\\Pay\\Gateways\\Mollie\\": "src/"
@@ -1449,8 +1457,8 @@
                 "issues": "https://github.com/wp-pay-gateways/mollie/issues",
                 "source": "https://github.com/wp-pay-gateways/mollie"
             },
-            "time": "2026-11-02T14:32:54+00:00",
-            "published-time": "2026-11-02T14:32:59+00:00"
+            "time": "2026-12-24T14:15:08+00:00",
+            "published-time": "2026-12-24T14:15:13+00:00"
         },
         {
             "name": "wp-pay/core",

@@ -9,9 +9,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.14.2] - 2026-12-28
+
 ### Fixed
 
 - Fixed translations being loaded before `init` by the Mollie manual URL ([pronamic/wp-pay-core#201](https://github.com/pronamic/wp-pay-core/issues/201)).
+- WooCommerce: renewal orders are now set to failed when the payment is fully charged back, so WooCommerce Subscriptions puts the subscription on hold and emails the customer a payment link. Other chargebacks of renewal orders are recorded in an order note. ([pronamic/pronamic.shop#71](https://github.com/pronamic/pronamic.shop/issues/71))
+- Mollie: fixed payments being aborted when linking the Mollie customer to a WordPress user fails, the failure is now added as a payment note. ([pronamic/wp-pronamic-pay-mollie#117](https://github.com/pronamic/wp-pronamic-pay-mollie/issues/117))
+
+### Composer
+
+- Changed `wp-pay-extensions/woocommerce` from `v4.17.0` to `v4.17.1`.
+	Release notes: https://github.com/pronamic/wp-pronamic-pay-woocommerce/releases/tag/v4.17.1
+- Changed `wp-pay-gateways/mollie` from `v4.22.0` to `v4.22.1`.
+	Release notes: https://github.com/pronamic/wp-pronamic-pay-mollie/releases/tag/v4.22.1
+
+Full set of changes: [`1.14.1...1.14.2`][1.14.2]
+
+[1.14.2]: https://github.com/pronamic/wp-pronamic-pay-with-mollie-for-woocommerce/compare/v1.14.1...v1.14.2
 
 ## [1.14.1] - 2026-12-23
 
